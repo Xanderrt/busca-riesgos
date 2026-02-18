@@ -1,0 +1,517 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  background-color: var(--terciario);
+  position: relative;
+}
+
+.container-top {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99;
+  transition: all 1s ease-in-out;
+  /* transform: translateY(-120rem); */
+}
+
+.container-menu {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99;
+  /* transition: all 0.3s ease-in-out;
+  transform: translateY(0); */
+
+  animation: inicio-delay forwards 1s ease-out;
+}
+
+.logo-juego {
+  width: 50rem;
+  height: auto;
+  transform: scale(1);
+  filter: drop-shadow(-0.2rem 0.4rem 0.1rem var(--transparent));
+  z-index: 2;
+
+  animation: logo-up forwards 2s 2s;
+}
+
+.inicio {
+  position: absolute;
+  font-size: 1.8rem;
+  font-weight: bold;
+  letter-spacing: 0.3rem;
+  text-transform: uppercase;
+  padding: 0.5rem 5rem;
+  border: none;
+  border-radius: 5rem;
+  z-index: 1;
+  box-shadow: -0.2rem 0.4rem 0.1rem var(--transparent);
+  background-color: var(--primario);
+  opacity: 0;
+
+  animation: show-btn forwards 2s 2s;
+}
+
+.inicio:hover {
+  background-color: var(--secundario);
+  cursor: pointer;
+}
+
+/* menú de selección */
+.container-top-menu {
+  width: 100%;
+  height: 10%;
+  position: absolute;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 4rem;
+}
+
+#back-home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+  min-width: 10rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+  letter-spacing: 0.3rem;
+  text-transform: uppercase;
+  padding: 0.3rem 2rem 0.3rem 1rem;
+  border: none;
+  border-radius: 5rem;
+  box-shadow: -0.2rem 0.4rem 0.1rem var(--transparent);
+  background-color: var(--primario);
+  transition: all 0.3s ease-in-out;
+  transform: scale(1) translateY(-10rem);
+}
+
+#back-home:hover {
+  background-color: var(--secundario);
+  transform: scale(1.02);
+}
+
+#back-home img {
+  width: 2rem;
+  height: auto;
+}
+
+.logo-juego-small {
+  width: 17rem;
+  top: 10%;
+  left: 2%;
+}
+
+.logo-juego-menu {
+  width: 17rem;
+  transition: all 0.3s ease-in-out;
+  transform: translateY(-10rem);
+}
+
+.titulo {
+  color: var(--white);
+}
+
+.container-menu {
+  width: 100vw;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  transition: all 0.3s ease-out;
+  transform: scale(0);
+}
+
+.caja-botones {
+  margin-top: 3rem;
+  display: flex;
+  gap: 2rem;
+}
+
+.opcion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 20rem;
+  height: 23rem;
+  background-color: var(--primario);
+  padding: 0.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.opcion:hover {
+  box-shadow: 0 0 3rem -0.7rem var(--terciario);
+}
+
+.opcion img {
+  width: 85%;
+  height: auto;
+}
+
+.opcion p {
+  font-weight: 500;
+}
+
+.inactivo {
+  background-color: var(--gray);
+}
+
+input {
+  display: none;
+}
+
+input:checked + label {
+  background-color: var(--secundario);
+}
+
+.boton {
+  margin-top: 2rem;
+  min-width: 20rem;
+  font-size: 1.8rem;
+  font-weight: bold;
+  letter-spacing: 0.3rem;
+  text-transform: uppercase;
+  padding: 0.5rem 5rem;
+  border: none;
+  border-radius: 5rem;
+  box-shadow: -0.2rem 0.4rem 0.1rem var(--transparent);
+  background-color: var(--primario);
+  transition: all 0.3s ease-in-out;
+  transform: scale(1);
+}
+
+.boton:hover {
+  background-color: var(--secundario);
+  transform: scale(1.02);
+}
+
+.texto-seleccion {
+  margin-top: 2rem;
+}
+
+/* Instrucciones */
+.cont-instrucciones {
+  position: absolute;
+  background-color: var(--white);
+  box-shadow: -0.5rem 0.5rem 0 var(--transparent);
+  width: 50rem;
+  height: 40rem;
+  border-radius: 1rem;
+  z-index: 101;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  transition: all 0.5s ease;
+  transform: translateX(200rem);
+}
+
+.title-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 16%;
+  background-color: var(--primario);
+  border: solid 0.25rem var(--primario);
+  border-radius: 0.9rem 0.9rem 0 0;
+}
+
+.info-box {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  height: 70%;
+  border-left: solid 0.25rem var(--secundario);
+  border-right: solid 0.25rem var(--secundario);
+}
+
+.img-inst {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  height: 80%;
+  overflow: hidden;
+  border-radius: 1.5rem;
+}
+
+.img {
+  width: 101%;
+  height: auto;
+}
+
+.gif {
+  width: 50%;
+}
+
+.text-inst {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  height: 20%;
+}
+
+.text-inst p {
+  padding: 0rem 1rem;
+  font-weight: 500;
+}
+
+.arrow-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 12%;
+  border: solid 0.2rem var(--terciario);
+  border-radius: 0 0 1rem 1rem;
+}
+
+.arrow {
+  width: 5rem;
+  height: 5rem;
+  background-color: var(--primario);
+  border: solid 0.2rem var(--terciario);
+  border-radius: 5rem;
+  margin: 0rem 2rem;
+  transition: all 0.3s ease;
+  transform: scale(1);
+  font-size: 2rem;
+}
+
+.arrow:hover {
+  transform: scale(1.1);
+}
+
+.arrow:active {
+  transform: scale(0.9);
+}
+
+/* FOOTER */
+.container-bottom {
+  width: 100%;
+  height: 10%;
+  position: absolute;
+  bottom: 0;
+  z-index: 99;
+}
+
+.logo-bol {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 20rem;
+  height: auto;
+}
+
+.logo-empresa {
+  position: absolute;
+  bottom: 10%;
+  left: 2%;
+  width: 12rem;
+  height: auto;
+}
+
+/* ANIMACIONES */
+@keyframes inicio-delay {
+  from {
+    transform: translateY(-100rem);
+  }
+  to {
+    transform: translateY(0rem);
+  }
+}
+
+@keyframes logo-up {
+  from {
+    transform: translateY(0rem);
+  }
+  to {
+    transform: translateY(-7rem);
+  }
+}
+
+@keyframes show-btn {
+  from {
+    transform: translateY(0rem);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(12rem);
+    opacity: 1;
+  }
+}
+
+@keyframes logo-out {
+  from {
+    transform: translateY(0rem);
+  }
+  to {
+    transform: translateY(-100rem);
+  }
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 960px) {
+  .container-top {
+    z-index: 105;
+  }
+
+  .logo-juego {
+    width: 20rem;
+    z-index: 99;
+  }
+
+  .logo-juego-small {
+    width: 8rem;
+    z-index: 102;
+  }
+
+  .inicio {
+    font-size: 1.4rem;
+    padding: 0.5rem 3rem;
+    z-index: 98;
+  }
+
+  #back-home {
+    width: 1rem;
+    font-size: 1rem;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  p {
+    font-size: 1.2rem;
+    padding: 0.5rem 1rem;
+    line-height: 1.4rem;
+  }
+
+  /*instrucciones*/
+  .cont-instrucciones {
+    width: 30rem;
+    height: 75%;
+    padding: 0.75rem;
+  }
+
+  .cont-instrucciones {
+    width: 30rem;
+    height: 75%;
+    padding: 0.75rem;
+  }
+
+  .title-box h1 {
+    font-size: 1.5rem;
+  }
+
+  .text-inst p {
+    font-size: 0.9rem;
+    line-height: 1;
+  }
+
+  .img-inst img {
+    width: auto;
+    height: 90%;
+  }
+
+  .gif {
+    width: 50%;
+  }
+
+  .arrow {
+    width: 2.8rem;
+    height: 2.8rem;
+    font-size: 1.2rem;
+  }
+
+  /*menu*/
+  .container-top-menu {
+    padding: 0.9rem;
+  }
+
+  .logo-juego-menu {
+    width: 8rem;
+    margin-top: 2rem;
+  }
+
+  .titulo {
+    font-size: 1.6rem;
+  }
+
+  .container-menu {
+    width: 100vw;
+    height: 70vh;
+  }
+
+  .caja-botones {
+    margin-top: 0.2rem;
+    display: flex;
+    gap: 0.8rem;
+  }
+
+  .opcion {
+    width: 11rem;
+    height: 11rem;
+    padding: 0.3rem;
+  }
+
+  .opcion img {
+    width: 70%;
+    padding-top: 0.5rem;
+    height: auto;
+  }
+
+  .opcion p {
+    font-size: 1rem;
+    line-height: 1;
+  }
+
+  .texto-seleccion {
+    margin-top: 0.4rem;
+  }
+
+  .boton {
+    margin-top: 0.5rem;
+    min-width: 1.5rem;
+    font-size: 1.5rem;
+    padding: 0.3rem 5rem;
+  }
+
+  /*footer*/
+
+  .logo-mc {
+    width: 6rem;
+    left: 3%;
+    bottom: 20%;
+  }
+
+  .logo-bol {
+    width: 10rem;
+  }
+}

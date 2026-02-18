@@ -1,0 +1,150 @@
+/* POSICIONES DE ACIERTOS */
+/* tablero 1 */
+#acierto1 {
+  grid-area: 6/12/8/14;
+  visibility: visible;
+}
+
+#acierto2 {
+  grid-area: 8/9/9/11;
+  visibility: hidden;
+}
+
+#acierto3 {
+  grid-area: 4/6/6/7;
+  visibility: hidden;
+}
+
+#acierto4 {
+  grid-area: 2/4/4/5;
+  visibility: hidden;
+}
+
+#acierto5 {
+  grid-area: 2/13/4/15;
+  visibility: hidden;
+}
+
+#acierto6 {
+  grid-area: 7/19/9/20;
+  visibility: hidden;
+}
+
+/* tablero 2 */
+#acierto7 {
+  grid-area: 6/13/8/15;
+  visibility: visible;
+}
+
+#acierto8 {
+  grid-area: 4/5/5/6;
+  visibility: hidden;
+}
+
+#acierto9 {
+  grid-area: 6/3/8/4;
+  visibility: hidden;
+}
+
+#acierto10 {
+  grid-area: 1/10/3/12;
+  visibility: hidden;
+}
+
+#acierto11 {
+  grid-area: 5/19/6/20;
+  visibility: hidden;
+}
+
+#acierto12 {
+  grid-area: 10/8/11/10;
+  visibility: hidden;
+}
+
+/* tablero 3 */
+#acierto13 {
+  grid-area: 9/15/11/16;
+  visibility: visible;
+}
+
+#acierto14 {
+  grid-area: 3/11/5/13;
+  visibility: hidden;
+}
+
+#acierto15 {
+  grid-area: 3/2/4/3;
+  visibility: hidden;
+}
+
+#acierto16 {
+  grid-area: 9/2/11/3;
+  visibility: hidden;
+}
+
+#acierto17 {
+  grid-area: 4/6/6/8;
+  visibility: hidden;
+}
+
+#acierto18 {
+  grid-area: 9/18/11/20;
+  visibility: hidden;
+}
+
+/* tablero 4 */
+#acierto19 {
+  grid-area: 7/1/9/3;
+  visibility: visible;
+}
+
+#acierto20 {
+  grid-area: 6/11/8/12;
+  visibility: hidden;
+}
+
+#acierto21 {
+  grid-area: 8/7/10/8;
+  visibility: hidden;
+}
+
+#acierto22 {
+  grid-area: 5/9/6/10;
+  visibility: hidden;
+}
+
+#acierto23 {
+  grid-area: 6/13/8/15;
+  visibility: hidden;
+}
+
+#acierto24 {
+  grid-area: 7/18/9/20;
+  visibility: hidden;
+}
+
+/* tablero 5 */
+#acierto25 {
+  grid-area: 8/4/10/6;
+  visibility: visible;
+}
+
+#acierto26 {
+  grid-area: 6/16/7/18;
+  visibility: hidden;
+}
+
+#acierto27 {
+  grid-area: 7/7/9/8;
+  visibility: hidden;
+}
+
+#acierto28 {
+  grid-area: 4/4/6/5;
+  visibility: hidden;
+}
+
+#acierto29 {
+  grid-area: 9/7/11/9;
+  visibility: hidden;
+}

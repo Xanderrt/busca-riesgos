@@ -1,0 +1,340 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.container-top {
+  width: 100%;
+  height: 10%;
+  position: absolute;
+  top: 0;
+  z-index: 99;
+  padding: 2rem 4rem;
+}
+
+.container-bottom {
+  width: 100%;
+  height: 10%;
+  position: absolute;
+  bottom: 0;
+  z-index: 99;
+}
+
+.logo-juego {
+  width: 17rem;
+  height: auto;
+  transition: all 0.3s ease-in-out;
+  transform: translateY(0rem);
+}
+
+.logo-bol {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 20rem;
+  height: auto;
+}
+
+.logo-empresa {
+  position: absolute;
+  bottom: 10%;
+  left: 5%;
+  width: 12rem;
+  height: auto;
+}
+
+.caja-pistas {
+  width: 28rem;
+  height: 16rem;
+  background-color: var(--white);
+  position: absolute;
+  top: 9%;
+  right: 2%;
+  transition: all 0.5s ease-in-out;
+  transform: scale(0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 2rem;
+  z-index: 98;
+}
+
+.modal-next {
+  position: absolute;
+  width: 30rem;
+  padding: 2rem 1.5rem;
+  background-color: var(--secundario);
+  color: var(--white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 2rem;
+  transition: all 0.3s ease-in-out;
+  transform: scale(0);
+  z-index: 99;
+  box-shadow: -0.2rem 0.4rem 0.1rem var(--transparent);
+}
+
+.next {
+  margin-top: 2rem;
+  width: 15rem;
+  height: 3rem;
+  border: none;
+  background-color: var(--primario);
+  border-radius: 5rem;
+  box-shadow: -0.2rem 0.4rem 0.1rem var(--transparent);
+  transition: all 0.3s ease-in;
+  transform: scale(1);
+  text-transform: uppercase;
+  font-weight: bolder;
+}
+
+.next:hover {
+  transform: scale(1.02);
+  background-color: var(--terciario);
+}
+
+.next:active {
+  transform: scale(0.98);
+  background-color: var(--primario);
+}
+
+.imgFin {
+  width: 5rem;
+  height: auto;
+}
+
+.emoji {
+  font-size: 4rem;
+  filter: drop-shadow(-0.5rem 0.7rem 0 var(--transparent));
+}
+
+.tablero {
+  width: 100rem;
+  height: 50rem;
+  /* background-color: var(--primario); */
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+  transition: all 1s ease-out;
+  z-index: 1;
+  position: absolute;
+  border-radius: 1rem;
+  box-shadow: -0.8rem 1.1rem 0 0 var(--transparent);
+}
+
+.tablero-pistas {
+  width: 90rem;
+  height: 45rem;
+  transition: all 1s ease-out;
+  z-index: 1;
+  position: absolute;
+  border-radius: 1rem;
+}
+
+.acierto {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: center;
+  align-self: center;
+  justify-self: center;
+  width: 5rem;
+  height: 5rem;
+  z-index: 99;
+  font-size: 0.5rem;
+}
+
+.front {
+  background: transparent;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  position: relative;
+  transition: 0.3s;
+  backface-visibility: hidden;
+  transform: rotateY(0deg);
+  transform-style: preserve-3d;
+  align-self: center;
+  justify-self: center;
+}
+
+.back {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  transform: rotateY(-180deg);
+  backface-visibility: hidden;
+  background: var(--terciario);
+  color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+}
+
+.back::selection {
+  background: transparent;
+}
+
+.descubierto {
+  transform: rotateY(-180deg);
+}
+
+/* tableros */
+#tablero1 {
+  /* background-image: url(../caza-riesgos-transer/img/tablero1.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat; */
+  background-color: var(--primario);
+  transition: all 1s ease-in-out;
+  transform: translateX(200rem);
+}
+
+#tablero2 {
+  /* background-image: url(../caza-riesgos-transer/img/tablero2.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat; */
+  background-color: var(--primario);
+  transition: all 1s ease-in-out;
+  transform: translateX(200rem);
+}
+
+#tablero3 {
+  /* background-image: url(../caza-riesgos-transer/img/tablero3.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat; */
+  background-color: var(--primario);
+  transition: all 1s ease-in-out;
+  transform: translateX(200rem);
+}
+
+#tablero4 {
+  /* background-image: url(../caza-riesgos-transer/img/tablero4.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat; */
+  background-color: var(--primario);
+  transition: all 1s ease-in-out;
+  transform: translateX(200rem);
+}
+
+#tablero5 {
+  /* background-image: url(../caza-riesgos-transer/img/tablero5.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat; */
+  background-color: var(--primario);
+  transition: all 1s ease-in-out;
+  transform: translateX(200rem);
+}
+
+/* MediaQueryes */
+
+@media screen and (min-width: 1281px) {
+  .tablero {
+    width: 110rem;
+    height: 55rem;
+  }
+
+  .caja-pistas {
+    top: 7%;
+    right: 5%;
+  }
+
+  .logo-empresa {
+    bottom: 7%;
+    left: 3%;
+  }
+
+  .acierto {
+    width: 6rem;
+    height: 6rem;
+  }
+}
+
+@media screen and (max-width: 960px) {
+  .container-top {
+    padding: 0.6rem 4rem;
+  }
+
+  .tablero {
+    width: 50rem;
+    height: 25rem;
+    box-shadow: 0.3rem 0.5rem 0 0 var(--transparent);
+  }
+
+  .caja-pistas {
+    width: 16rem;
+    height: auto;
+    min-height: 8rem;
+    top: 4%;
+    right: 1%;
+  }
+
+  .caja-pistas h2 {
+    font-size: 1.5rem;
+    padding: 0.2rem;
+    margin-bottom: 0;
+    margin-top: 0.4rem;
+  }
+
+  .caja-pistas p {
+    font-size: 1rem;
+    padding: 0.5rem 0.5rem;
+  }
+
+  .acierto {
+    width: 2.3rem;
+    height: 2.3rem;
+    font-size: 1.4rem;
+  }
+
+  .back {
+    font-size: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  p {
+    font-size: 1.2rem;
+    padding: 0.8rem 2rem;
+  }
+
+  .logo-juego {
+    width: 9rem;
+    padding: 0;
+  }
+
+  .logo-empresa {
+    width: 10rem;
+    left: 3%;
+    bottom: 20%;
+  }
+
+  .logo-bol {
+    width: 15rem;
+  }
+}
+
+/* @media only screen and (max-width: 700px) {
+  .tablero {
+    width: 40rem;
+    height: 20rem;
+    box-shadow: 0.3rem 0.5rem 0 0 var(--transparent);
+  }
+} */

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- favicon -->
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon" />
+
+    <!-- estilos -->
+    <link rel="stylesheet" href="css/root.css" />
+    <link rel="stylesheet" href="css/index.css" />
+
+    <!-- font awesome -->
+    <script
+      src="https://kit.fontawesome.com/32bb34e7d2.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Titulo -->
+    <title>CazaRiesgos | Selección de tablero</title>
+  </head>
+  <body>
+    <!-- header -->
+    <div class="container-top-menu">
+      <img src="img/logo-juego.png" class="logo-juego-menu" />
+      <button id="back-home"><img src="img/back.png" /> Volver</button>
+    </div>
+
+    <!--Main-->
+    <div class="container-menu">
+      <h1 class="titulo">Selecciona tu Tablero</h1>
+      <div class="caja-botones">
+        <input type="radio" name="tablero" id="opcion1" />
+        <label for="opcion1" class="opcion">
+          <img src="img/opcion1.png" alt="tablero1" />
+          <p>Administración</p>
+        </label>
+        <input type="radio" name="tablero" id="opcion2" />
+        <label for="opcion2" class="opcion">
+          <img src="img/opcion2.png" alt="tablero1" />
+          <p>Conductor</p>
+        </label>
+        <input type="radio" name="tablero" id="opcion3" />
+        <label for="opcion3" class="opcion">
+          <img src="img/opcion3.png" alt="tablero1" />
+          <p>Taller</p>
+        </label>
+      </div>
+      <p class="texto-seleccion" id="texto-seleccionado"></p>
+      <button class="boton" id="iniciar-juego">Iniciar</button>
+    </div>
+
+    <!-- footer -->
+    <div class="container-bottom">
+      <img src="img/inf-der.png" class="logo-bol" />
+      <img src="img/logo-empresa.png" class="logo-empresa" />
+    </div>
+
+    <!-- scripts -->
+    <script src="js/menu.js"></script>
+  </body>
+</html>
