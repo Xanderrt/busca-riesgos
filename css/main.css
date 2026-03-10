@@ -192,50 +192,50 @@
 
 /* tableros */
 #tablero1 {
-  /* background-image: url(../caza-riesgos-transer/img/tablero1.png);
+  background-image: url(../img/tablero1.png);
   background-position: center;
   background-size: cover;
-  background-repeat: no-repeat; */
+  background-repeat: no-repeat;
   background-color: var(--primario);
   transition: all 1s ease-in-out;
   transform: translateX(200rem);
 }
 
 #tablero2 {
-  /* background-image: url(../caza-riesgos-transer/img/tablero2.png);
+  background-image: url(../img/tablero2.png);
   background-position: center;
   background-size: cover;
-  background-repeat: no-repeat; */
+  background-repeat: no-repeat;
   background-color: var(--primario);
   transition: all 1s ease-in-out;
   transform: translateX(200rem);
 }
 
 #tablero3 {
-  /* background-image: url(../caza-riesgos-transer/img/tablero3.png);
+  background-image: url(../img/tablero3.png);
   background-position: center;
   background-size: cover;
-  background-repeat: no-repeat; */
+  background-repeat: no-repeat;
   background-color: var(--primario);
   transition: all 1s ease-in-out;
   transform: translateX(200rem);
 }
 
 #tablero4 {
-  /* background-image: url(../caza-riesgos-transer/img/tablero4.png);
+  background-image: url(../img/tablero4.png);
   background-position: center;
   background-size: cover;
-  background-repeat: no-repeat; */
+  background-repeat: no-repeat;
   background-color: var(--primario);
   transition: all 1s ease-in-out;
   transform: translateX(200rem);
 }
 
 #tablero5 {
-  /* background-image: url(../caza-riesgos-transer/img/tablero5.png);
+  background-image: url(../img/tablero5.png);
   background-position: center;
   background-size: cover;
-  background-repeat: no-repeat; */
+  background-repeat: no-repeat;
   background-color: var(--primario);
   transition: all 1s ease-in-out;
   transform: translateX(200rem);
