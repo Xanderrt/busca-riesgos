@@ -316,7 +316,7 @@ input:checked + label {
   z-index: 99;
 }
 
-.logo-bol {
+.logo-empresa-sec {
   position: absolute;
   bottom: 0;
   right: 0;
