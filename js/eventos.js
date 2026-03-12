@@ -24,16 +24,16 @@ acierto4.addEventListener("click", () => {
 
 acierto5.addEventListener("click", () => {
   acierto5.classList.add("descubierto");
-  renovarPista(pista6, acierto6);
-});
-
-acierto6.addEventListener("click", () => {
-  acierto6.classList.add("descubierto");
   cajaPistas.style.transform = "scale(0)";
   abrirModalFinal();
 });
 
 //Tablero 2
+acierto6.addEventListener("click", () => {
+  acierto6.classList.add("descubierto");  
+  renovarPista(pista7, acierto7);
+});
+
 acierto7.addEventListener("click", () => {
   acierto7.classList.add("descubierto");
   renovarPista(pista8, acierto8);
@@ -51,9 +51,11 @@ acierto9.addEventListener("click", () => {
 
 acierto10.addEventListener("click", () => {
   acierto10.classList.add("descubierto");
-  renovarPista(pista11, acierto11);
+  cajaPistas.style.transform = "scale(0)";
+  abrirModal2(toTablero3);
 });
 
+//Tablero 3
 acierto11.addEventListener("click", () => {
   acierto11.classList.add("descubierto");
   renovarPista(pista12, acierto12);
@@ -61,11 +63,9 @@ acierto11.addEventListener("click", () => {
 
 acierto12.addEventListener("click", () => {
   acierto12.classList.add("descubierto");
-  cajaPistas.style.transform = "scale(0)";
-  abrirModal2(toTablero3);
+  renovarPista(pista13, acierto13);
 });
 
-//Tablero 3
 acierto13.addEventListener("click", () => {
   acierto13.classList.add("descubierto");
   renovarPista(pista14, acierto14);
@@ -78,9 +78,11 @@ acierto14.addEventListener("click", () => {
 
 acierto15.addEventListener("click", () => {
   acierto15.classList.add("descubierto");
-  renovarPista(pista16, acierto16);
+  cajaPistas.style.transform = "scale(0)";
+  abrirModalFinal();
 });
 
+//Tablero 4
 acierto16.addEventListener("click", () => {
   acierto16.classList.add("descubierto");
   renovarPista(pista17, acierto17);
@@ -93,11 +95,9 @@ acierto17.addEventListener("click", () => {
 
 acierto18.addEventListener("click", () => {
   acierto18.classList.add("descubierto");
-  cajaPistas.style.transform = "scale(0)";
-  abrirModalFinal();
+  renovarPista(pista19, acierto19);
 });
 
-//Tablero 4
 acierto19.addEventListener("click", () => {
   acierto19.classList.add("descubierto");
   renovarPista(pista20, acierto20);
@@ -105,9 +105,11 @@ acierto19.addEventListener("click", () => {
 
 acierto20.addEventListener("click", () => {
   acierto20.classList.add("descubierto");
-  renovarPista(pista21, acierto21);
+  cajaPistas.style.transform = "scale(0)";
+  abrirModal4(toTablero5);
 });
 
+//Tablero 5
 acierto21.addEventListener("click", () => {
   acierto21.classList.add("descubierto");
   renovarPista(pista22, acierto22);
@@ -125,33 +127,11 @@ acierto23.addEventListener("click", () => {
 
 acierto24.addEventListener("click", () => {
   acierto24.classList.add("descubierto");
-  cajaPistas.style.transform = "scale(0)";
-  abrirModal4(toTablero5);
+  renovarPista(pista25, acierto25);
 });
 
-//Tablero 5
 acierto25.addEventListener("click", () => {
   acierto25.classList.add("descubierto");
-  renovarPista(pista26, acierto26);
-});
-
-acierto26.addEventListener("click", () => {
-  acierto26.classList.add("descubierto");
-  renovarPista(pista27, acierto27);
-});
-
-acierto27.addEventListener("click", () => {
-  acierto27.classList.add("descubierto");
-  renovarPista(pista28, acierto28);
-});
-
-acierto28.addEventListener("click", () => {
-  acierto28.classList.add("descubierto");
-  renovarPista(pista29, acierto29);
-});
-
-acierto29.addEventListener("click", () => {
-  acierto29.classList.add("descubierto");
   cajaPistas.style.transform = "scale(0)";
   abrirModalFinal();
 });

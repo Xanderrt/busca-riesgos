@@ -1,7 +1,3 @@
-//Luxon
-const DateTime = luxon.DateTime;
-const comienzo = DateTime.now();
-
 //funciones
 function iniciarJuego(tablero, pista) {
   cajaPistas.innerHTML = `<h2>Pista</h2>` + `<p>${pista.text}</p>`;
@@ -39,7 +35,7 @@ function abrirModal1(e) {
   setTimeout(() => {
     modal.innerHTML =
       `<p>${e.text}</p>` +
-      `<button class="next" onclick="cambiarTablero(tablero1, tablero2, pista7)">siguiente mapa</button>`;
+      `<button class="next" onclick="cambiarTablero(tablero1, tablero2, pista6)">siguiente mapa</button>`;
     modal.style.transform = "scale(1)";
   }, 300);
 }
@@ -48,7 +44,7 @@ function abrirModal2(e) {
   setTimeout(() => {
     modal.innerHTML =
       `<p>${e.text}</p>` +
-      `<button class="next" onclick="cambiarTablero(tablero2, tablero3, pista13)">siguiente mapa</button>`;
+      `<button class="next" onclick="cambiarTablero(tablero2, tablero3, pista11)">siguiente mapa</button>`;
     modal.style.transform = "scale(1)";
   }, 300);
 }
@@ -57,7 +53,7 @@ function abrirModal3(e) {
   setTimeout(() => {
     modal.innerHTML =
       `<p>${e.text}</p>` +
-      `<button class="next" onclick="cambiarTablero(tablero3, tablero4, pista19)">siguiente mapa</button>`;
+      `<button class="next" onclick="cambiarTablero(tablero3, tablero4, pista16)">siguiente mapa</button>`;
     modal.style.transform = "scale(1)";
   }, 300);
 }
@@ -66,24 +62,16 @@ function abrirModal4(e) {
   setTimeout(() => {
     modal.innerHTML =
       `<p>${e.text}</p>` +
-      `<button class="next" onclick="cambiarTablero(tablero4, tablero5, pista25)">siguiente mapa</button>`;
+      `<button class="next" onclick="cambiarTablero(tablero4, tablero5, pista21)">siguiente mapa</button>`;
     modal.style.transform = "scale(1)";
   }, 300);
 }
 
 function abrirModalFinal() {
-  const fin = DateTime.now();
-  const Interval = luxon.Interval;
-  // const tiempoParaJugar = Interval.fromDateTimes(comienzo, fin);
-
   setTimeout(() => {
     modal.innerHTML =
       `<p class="emoji">🎊🥳🎊</p>` +
-      `<p >Lo lograste</p>` +
-      // `<p>Tardaste ${tiempoParaJugar.length(
-      //   "minutes"
-      // )} minutos en completar el juego</p>` +
-      '<button class="next" onclick="finalizarJuego()">Finalizar</button>';
+      `<p >Lo lograste</p>` + '<button class="next" onclick="finalizarJuego()">Finalizar</button>';
     modal.style.transform = "scale(1)";
   }, 300);
 }

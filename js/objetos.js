@@ -35,43 +35,39 @@ class Pista {
 // -- AQUI SE AGREGAN LAS PISTAS CORRESPONDIENTES A CADA TABLERO -- //
 
 //--- Tablero 1
-const pista1 = new Pista("Pista 1");
-const pista2 = new Pista("Pista 2");
-const pista3 = new Pista("Pista 3");
-const pista4 = new Pista("Pista 4");
-const pista5 = new Pista("Pista 5");
-const pista6 = new Pista("Pista 6");
+const pista1 = new Pista("Encuentra al hombre paseando a su perro");
+const pista2 = new Pista("Encuentra a la pareja bailando");
+const pista3 = new Pista("Encuentra al hombre limpiando nieve");
+const pista4 = new Pista("Encuentra la pareja esquiando en la calle");
+const pista5 = new Pista("Encuentra la familia armando un mueñeco de nieve");
 
 //--- Tablero 2
-const pista7 = new Pista("Pista 7");
-const pista8 = new Pista("Pista 8");
-const pista9 = new Pista("Pista 9");
-const pista10 = new Pista("Pista 10");
-const pista11 = new Pista("Pista 11");
-const pista12 = new Pista("Pista 12");
+const pista6 = new Pista("Encuentra a la momia");
+const pista7 = new Pista("Encuentra a la pareja de fantasmas");
+const pista8 = new Pista("Encuentra al fantasma con cabeza de calabaza");
+const pista9 = new Pista("Encuentra la bruja repartiendo calabazas");
+const pista10 = new Pista("Encuentra la madre disfrazada con su hija pequeña");
 
 //--- Tablero 3
-const pista13 = new Pista("Pista 13");
-const pista14 = new Pista("Pista 14");
-const pista15 = new Pista("Pista 15");
-const pista16 = new Pista("Pista 16");
-const pista17 = new Pista("Pista 17");
-const pista18 = new Pista("Pista 18");
+const pista11 = new Pista("Encuentra a la pareja trotando");
+const pista12 = new Pista("Encuentra la familia patinando");
+const pista13 = new Pista("Encuentra la madre saltando lazo con su hija");
+const pista14 = new Pista("Encuentra niño montando bicicleta");
+const pista15 = new Pista("Encuentra hombre haciendo dominadas");
 
 //--- Tablero 4
-const pista19 = new Pista("Pista 19");
-const pista20 = new Pista("Pista 20");
-const pista21 = new Pista("Pista 21");
-const pista22 = new Pista("Pista 22");
-const pista23 = new Pista("Pista 23");
-const pista24 = new Pista("Pista 24");
+const pista16 = new Pista("Encuentra al trabajador construyendo un muro");
+const pista17 = new Pista("Encuentra al hombre cargando tablas el solo");
+const pista18 = new Pista("Encuentra al arquitecto");
+const pista19 = new Pista("Encuentra al constructor llevando una carretilla");
+const pista20 = new Pista("Encuentra los dos trabajadores que no estan haciendo nada");
 
 //--- Tablero 5
-const pista25 = new Pista("Pista 25");
-const pista26 = new Pista("Pista 26");
-const pista27 = new Pista("Pista 27");
-const pista28 = new Pista("Pista 28");
-const pista29 = new Pista("Pista 29");
+const pista21 = new Pista("Encuentra al trabajador disfrutando su hora de descanso");
+const pista22 = new Pista("Encuentra al trabajador en silla de ruedas");
+const pista23 = new Pista("Encuentra a la capacitadora");
+const pista24 = new Pista("Encuentra al estresado");
+const pista25 = new Pista("Encuentra al hombre con el maletin");
 
 //Modales
 class Modal {

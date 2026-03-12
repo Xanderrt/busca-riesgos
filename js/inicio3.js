@@ -1,1 +1,1 @@
-iniciarJuego(tablero4, pista19);
+iniciarJuego(tablero4, pista16);
